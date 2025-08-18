@@ -1,4 +1,4 @@
-package main;
+package main.Array;
 import java.util.Scanner;
 
 public class Array {
